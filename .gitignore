@@ -1,5 +1,44 @@
-.\sepsis-data-clean-6.csb
+# Datos / artefactos grandes (no versionar)
+sepsis-data-clean-6.csv
+sepsis-data-clean-infection-time.csv
+*.pkl
+*.joblib
+mlflow.db
+mlruns/
 
-.\sepsis-data-clean-infection-time.csv
+# Entornos virtuales
+.venv/
+venv/
+.env/
 
-.\.venv
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Logs y outputs
+*.log
+*.csv  # opcional, si quieres ignorar *todos* csvs - quítalo si solo quieres los dos concretos
+
+# IDEs / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test / cache
+.pytest_cache/
+.coverage
+.tox/
+
+# Visualización / figuras auto-generadas
+figures/
+*.png
+*.pdf
+
+# Otros
+*.sqlite
+*.db
